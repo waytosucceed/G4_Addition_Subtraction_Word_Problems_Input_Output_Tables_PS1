@@ -1,0 +1,282 @@
+{
+  "heading": "G4_Addition and Subtraction Word Problems, Input/Output Tables",
+  "topics": [
+    {
+        "heading": "Addition and Subtraction Word Problems, Input/Output Tables",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "In the science lab storeroom, there were 84 test tubes. After an experiment, 29 test tubes were left.<br> How many test tubes were used? What number goes in the blank?<br>84 - ______ = 29"
+    ],
+    "input": [""],
+    "answer": ["55"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A lab device cost $720. The school has already paid $460. How much money is still unpaid?<br> What number goes in the blank?<br>$720 - $460 = $______"
+    ],
+    "input": [""],
+    "answer": ["260"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Diana says that if 32 more safety goggles are added to 48 goggles, the total will be 80 goggles.<br> Is Diana’s statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Matt says that if 18 lab notebooks are added to 75 notebooks, the total number of notebooks will be 103.<br>Is Matt’s statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "There were 46 students in the science lab. Later, 17 more students joined the group.<br> Matt says the total number of students is 63.<br> Diana says the total number of students is 29. <br>Who is right?"
+    ],
+    "options": [
+      { "text": "Matt" },
+      { "text": "Diana" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The lab had 92 sample jars. During testing, 28 jars were used.<br> Matt says the number of jars left is 120.<br> Diana says the number of jars left is 64.<br> Who is right?"
+    ],
+    "options": [
+      { "text": "Matt" },
+      { "text": "Diana" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The science lab prepared 68 experiment kits.<br> During the day, 24 more kits were prepared.<br> How many experiment kits are there now?"
+    ],
+    "options": [
+      { "text": "38" },
+      { "text": "92" },
+      { "text": "34" },
+      { "text": "44" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "For a science fair, the lab had 35 posters. <br>Later, 19 more posters were brought from another room. <br>How many posters are there now?"
+    ],
+    "options": [
+      { "text": "16" },
+      { "text": "44" },
+      { "text": "54" },
+      { "text": "64" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "There were 84 books in the school library.<br> Later, more books were added.<br> Which number cannot be the new total?"
+    ],
+    "options": [
+      { "text": "90" },
+      { "text": "100" },
+      { "text": "85" },
+      { "text": "72" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The science lab had 50 safety helmets.<br> Later, new helmets were delivered.<br> Which option cannot be the total number of helmets now?"
+    ],
+    "options": [
+      { "text": "58" },
+      { "text": "73" },
+      { "text": "42" },
+      { "text": "51" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The lab had 96 gloves. 28 gloves were used during an experiment. The lab also cleaned 15 tables.<br> How many gloves are left?"
+    ],
+    "options": [
+      { "text": "68" },
+      { "text": "124" },
+      { "text": "81" },
+      { "text": "43" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "There were 72 students in the school hall. 19 students left for sports practice. The hall has 6 doors. How many students are still in the hall?"
+    ],
+    "options": [
+      { "text": "47" },
+      { "text": "53" },
+      { "text": "66" },
+      { "text": "91" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The classroom had 45 chairs. 18 chairs were taken away for repairs. The room also has 3 windows. How many chairs are left?"
+    ],
+    "options": [
+      { "text": "27" },
+      { "text": "30" },
+      { "text": "42" },
+      { "text": "63" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The lab had 60 test tubes. Some test tubes were used, and later more test tubes were added. Which statement must be true?"
+    ],
+    "options": [
+      { "text": "The final number is 0" },
+      { "text": "The final number is exactly 60" },
+      { "text": "The final number depends on how many were added" },
+      { "text": "The final number is always less than 60" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "There were 40 markers in the classroom. Some markers were lost, and later new markers arrived. Which statement is always correct?"
+    ],
+    "options": [
+      { "text": "The final number is less than 40" },
+      { "text": "The final number is greater than 40" },
+      { "text": "The final number could be more or less than 40" },
+      { "text": "The final number is zero" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "To unlock the storage room, Dr. Nova showed Matt and Diana a control panel. The panel follows an addition rule. Complete the output column."
+    ],
+    "type": "table",
+    "input": ["Add 25","Input","Output","45", "_____", "80", "_____"],
+    "answer": ["70","105"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "In the lab kitchen, Diana tracked how many apples remained after some were used for testing. She followed the same subtraction rule each time. Complete the output column."
+    ],
+    "type": "table",
+    "input": ["Subtract: 4","Input","Output","14", "_____", "11", "_____","9", "_____"],
+    "answer": ["10","7","5"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "As Matt crossed the glowing bridge inside the lab, he saw a number pattern. He must find the rule to move forward. Which rule is being used?"
+    ],
+    "options": [
+      { "text": "Add 7" },
+      { "text": "Add 9" },
+      { "text": "Add 8" },
+      { "text": "Add 10" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Diana checked the milk cartons used in the lab café. Each day, the same subtraction rule was applied. Which subtraction rule is being used?"
+    ],
+    "options": [
+      { "text": "Subtract 4" },
+      { "text": "Subtract 5" },
+      { "text": "Subtract 6" },
+      { "text": "Subtract 7" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Before closing the science lab for the day, Dr. Nova showed Matt the bread supply chart from the lab café. Matt says the rule of the table is Subtract 8. Is Matt correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "As the final check for the day, Dr. Nova displayed another supply chart on the lab screen. Diana says the rule is Add 14. Is Diana correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Before closing the lab café, Dr. Nova checked the snack supply chart. Complete the input column."
+    ],
+    "type": "table",
+    "input": ["Subtract 12","Input","Output","_____", "48", "_____","73"],
+    "answer": ["60","85"]
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "As the final task of the day, Dr. Nova showed another chart on the lab screen. Complete the input column."
+    ],
+    "type": "table",
+    "input": ["Add 13","Input","Output","_____", "52", "_____","79"],
+    "answer": ["39","66"]
+  }
+]
+
+
+
+      }
+  ]
+}

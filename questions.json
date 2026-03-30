@@ -1,0 +1,144 @@
+{
+  "heading": "G4_Input/Output Tables On Addition and Subtraction",
+  "topics": [
+    {
+        "heading": "Input/Output Tables On Addition and Subtraction",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["To unlock the storage room, Dr. Nova showed Matt and Diana a control panel. The panel follows an addition rule. Complete the output column."],
+    "type": "table",
+    "input": ["Add 25","Input","Output","45", "_____", "80", "_____"],
+    "answer": ["70","105"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["While checking the lab supply chart, Dr. Nova showed another table that follows an addition rule. Use the rule to complete the output column."],
+    "type": "table",
+    "input": ["Add 18","Input","Output","16", "_____", "24", "_____"],
+    "answer": ["34","42"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["In the lab kitchen, Diana tracked how many apples remained after some were used for testing. She followed the same subtraction rule each time. Complete the output column."],
+    "type": "table",
+    "input": ["Subtract 4","Input","Output","14", "_____", "11", "_____", "9", "_____"],
+    "answer": ["10","7","5"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Diana looked at another chart where some materials were used during testing. The chart follows the same subtraction rule for every input. Use the rule to complete the output column."],
+    "type": "table",
+    "input": ["Subtract 7","Input","Output","35", "_____", "48", "_____"],
+    "answer": ["28","41"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Before closing the lab café, Dr. Nova checked the snack supply chart. Complete the input column."],
+    "type": "table",
+    "input": ["Rule: Subtract 12","Input","Output","_____", "48", "_____", "73"],
+    "answer": ["60","85"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["While reviewing the experiment log, Dr. Nova checked another chart that follows the same subtraction rule. Complete the input column."],
+    "type": "table",
+    "input": ["Rule: Subtract 11","Input","Output","_____", "19", "_____", "26"],
+    "answer": ["30","37"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["As the final task of the day, Dr. Nova showed another chart on the lab screen. Complete the input column."],
+    "type": "table",
+    "input": ["Rule: Add 13","Input","Output","_____", "52", "_____", "79"],
+    "answer": ["39","66"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["Diana then checked another supply chart used during the experiments. The chart follows the same addition rule. Complete the input column."],
+    "type": "table",
+    "input": ["Rule: Add 16","Input","Output","_____", "40", "_____", "58"],
+    "answer": ["24","42"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["As Matt crossed the glowing bridge inside the lab, he saw a number pattern. He must find the rule to move forward. Which rule is being used?"],
+    "options": [
+      { "text": "Add 7" },
+      { "text": "Add 9" },
+      { "text": "Add 8" },
+      { "text": "Add 10" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Diana checked the milk cartons used in the lab café. Each day, the same subtraction rule was applied. Which subtraction rule is being used?"],
+    "options": [
+      { "text": "Subtract 14" },
+      { "text": "Subtract 19" },
+      { "text": "Subtract 22" },
+      { "text": "Subtract 21" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["While checking another experiment chart, Dr. Nova showed Matt and Diana a new table on the lab screen. They noticed that the numbers follow the same pattern. Which rule changes the input to the output?"],
+    "options": [
+      { "text": "Add 5" },
+      { "text": "Add 6" },
+      { "text": "Add 7" },
+      { "text": "Add 8" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Before closing the science lab for the day, Dr. Nova showed Matt the bread supply chart from the lab café. Matt says the rule of the table is Subtract 8. Is Matt correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["As the final task of the day, Dr. Nova showed Matt and Diana another chart on the lab screen. Matt says the rule is Subtract 17. Is Matt correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["As the final check for the day, Dr. Nova displayed another supply chart on the lab screen. Diana says the rule is Add 14. Is Diana correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["While checking another experiment chart, Dr. Nova showed Matt and Diana a new table on the lab screen. Diana says the rule is Add 12. Is Diana correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/23.png"
+  }
+]
+
+
+      }
+  ]
+}
